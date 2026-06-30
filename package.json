@@ -1,0 +1,13 @@
+{
+  "name": "neo-tic-tac-toe",
+  "version": "1.0.0",
+  "description": "A modern glassmorphism Tic-Tac-Toe web application with Minimax AI.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.2.0"
+  }
+}
